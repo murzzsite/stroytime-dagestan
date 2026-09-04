@@ -41,9 +41,9 @@
   });
 
   // ===== FORM SUBMIT → CLOUDFLARE WORKER → TELEGRAM =====
-  const form = document.getElementById('leadForm');
-  form?.addEventListener('submit', async e => {
+  async function handleLeadSubmit(e) {
     e.preventDefault();
+    const form = e.target;
     const btn = form.querySelector('button[type="submit"]');
     const orig = btn.textContent;
 
@@ -52,6 +52,11 @@
     fd.forEach((v, k) => { payload[k] = v; });
 
     if (payload._gotcha) return;
+
+    if (form.dataset.quizAnswers) {
+      const extra = payload.comment ? payload.comment + '\n\n' : '';
+      payload.comment = extra + form.dataset.quizAnswers;
+    }
 
     if (!payload.name || (!payload.phone && !payload.contact)) {
       alert('Заполните имя и контактные данные');
@@ -76,7 +81,75 @@
     } finally {
       setTimeout(() => { btn.textContent = orig; btn.disabled = false; }, 3000);
     }
+  }
+  document.querySelectorAll('.js-lead-form, #leadForm').forEach(f => f.addEventListener('submit', handleLeadSubmit));
+
+  // ===== QUIZ =====
+  const quizBox = document.querySelector('.quiz__box');
+  if (quizBox) {
+    const steps = Array.from(quizBox.querySelectorAll('.quiz__step'));
+    const progressBar = document.getElementById('quizProgressBar');
+    const backBtn = document.getElementById('quizBack');
+    const answers = {};
+    let current = 0;
+
+    function showStep(idx) {
+      steps.forEach(s => s.classList.remove('is-active'));
+      steps[idx].classList.add('is-active');
+      current = idx;
+      progressBar.style.width = Math.round((idx / (steps.length - 1)) * 100) + '%';
+      backBtn.hidden = idx === 0;
+    }
+
+    quizBox.querySelector('.quiz__start')?.addEventListener('click', () => showStep(1));
+    backBtn?.addEventListener('click', () => showStep(Math.max(0, current - 1)));
+
+    steps.forEach(step => {
+      step.querySelectorAll('.quiz__option').forEach(opt => {
+        opt.addEventListener('click', () => {
+          step.querySelectorAll('.quiz__option').forEach(o => o.classList.remove('is-selected'));
+          opt.classList.add('is-selected');
+          const question = step.dataset.question;
+          answers[question] = opt.textContent;
+
+          const quizForm = document.getElementById('quizForm');
+          if (quizForm) {
+            quizForm.dataset.quizAnswers = Object.entries(answers)
+              .map(([q, a]) => `${q} ${a}`)
+              .join('\n');
+          }
+
+          setTimeout(() => {
+            const next = steps.indexOf(step) + 1;
+            if (next < steps.length) showStep(next);
+          }, 220);
+        });
+      });
+    });
+  }
+
+  // ===== OBJECTS GRID TOGGLE =====
+  const objectsGrid = document.getElementById('objectsGrid');
+  const objectsToggle = document.getElementById('objectsToggle');
+  objectsToggle?.addEventListener('click', () => {
+    const expanded = objectsGrid.classList.toggle('is-expanded');
+    objectsToggle.textContent = expanded ? 'Свернуть' : 'Показать все 20 объектов';
   });
+
+  // ===== VIDEO CARD MODAL =====
+  const videoOpen = document.getElementById('videoCardOpen');
+  const videoModal = document.getElementById('videoModal');
+  const videoPlayer = document.getElementById('videoModalPlayer');
+  function closeVideoModal() {
+    videoModal.hidden = true;
+    videoPlayer.pause();
+  }
+  videoOpen?.addEventListener('click', () => {
+    videoModal.hidden = false;
+    videoPlayer.play().catch(() => {});
+  });
+  document.getElementById('videoModalClose')?.addEventListener('click', closeVideoModal);
+  document.getElementById('videoModalCloseBtn')?.addEventListener('click', closeVideoModal);
 
   // Smooth scroll
   document.querySelectorAll('a[href^="#"]').forEach(a => {

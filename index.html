@@ -14,7 +14,7 @@
 
 <header class="header" id="header">
   <div class="container header__inner">
-    <a href="#" class="logo"><span class="logo__main">Строй</span><span class="logo__suffix">Тайм</span></a>
+    <a href="#" class="logo"><img src="assets/logo.png" alt="СтройТайм" class="logo__img"></a>
     <nav class="nav" id="nav">
       <a href="#services">Услуги</a>
       <a href="#kits">Комплектации</a>
@@ -24,7 +24,7 @@
       <a href="#contacts">Контакты</a>
     </nav>
     <div class="header__actions">
-      <a href="tel:+79280000000" class="header__phone">+7 (928) 000-00-00</a>
+      <a href="tel:+79282388856" class="header__phone">+7 (928) 238-88-56</a>
       <a href="#leadForm" class="btn btn--accent header__cta">
         <svg class="header__cta-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 12h16M14 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
         <span>Оставить заявку</span>
@@ -49,20 +49,110 @@
         </div>
         <div class="hero__stats">
           <div class="stat"><span class="stat__num" data-target="100">0</span><span class="stat__plus">+</span><span class="stat__label">домов построено с 2019 года</span></div>
-          <div class="stat"><span class="stat__num">7 млн ₽</span><span class="stat__label">средний чек строительства</span></div>
           <div class="stat"><span class="stat__num" data-target="15">0</span><span class="stat__label">лет гарантии по договору</span></div>
-          <div class="stat"><span class="stat__num" data-target="3">0</span><span class="stat__label">офиса в Дагестане</span></div>
+          <div class="stat"><span class="stat__num" data-target="2">0</span><span class="stat__label">офиса в Дагестане</span></div>
         </div>
       </div>
       <div class="hero__card">
         <div class="hero__card-badge">Фиксированная цена</div>
         <h3>Проект + стройка = один договор</h3>
-        <p>При заключении договора на строительство проектирование дома — бесплатно. Вы заранее знаете проект, состав работ и итоговую стоимость.</p>
+        <p>При заключении договора на строительство стоимость разработки проекта вычитается из итоговой стоимости строительства. Вы заранее знаете проект, состав работ и итоговую стоимость.</p>
         <ul class="hero__card-list">
           <li>Каркас, предчистовая или под ключ</li>
-          <li>Строительство от 30 000 ₽/м²</li>
+          <li>Каркас — от 30 000 ₽/м², предчистовая — от 45 000 ₽/м²</li>
           <li>Приёмка с актом на каждом этапе</li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- КВИЗ -->
+  <section class="section quiz" id="quiz">
+    <div class="container">
+      <div class="quiz__box">
+        <div class="quiz__progress"><span class="quiz__progress-bar" id="quizProgressBar"></span></div>
+
+        <div class="quiz__step is-active" data-step="0">
+          <p class="section__eyebrow">Расчёт за 1 минуту</p>
+          <h2 class="quiz__title">Давайте рассчитаем строительство вашего дома в несколько кликов</h2>
+          <p class="quiz__lead">Ответьте на 5 коротких вопросов — пришлём каталог типовых проектов с ценами и перезвоним с расчётом.</p>
+          <button type="button" class="btn btn--accent btn--lg quiz__start">Начать расчёт</button>
+        </div>
+
+        <div class="quiz__step" data-step="1" data-question="Сколько этажей хотели бы в доме?">
+          <span class="quiz__step-label">Вопрос 1 из 5</span>
+          <h3 class="quiz__question">Сколько этажей хотели бы в доме?</h3>
+          <div class="quiz__options">
+            <button type="button" class="quiz__option">1</button>
+            <button type="button" class="quiz__option">2</button>
+            <button type="button" class="quiz__option">Более 2</button>
+          </div>
+        </div>
+
+        <div class="quiz__step" data-step="2" data-question="Какую площадь дома рассматриваете?">
+          <span class="quiz__step-label">Вопрос 2 из 5</span>
+          <h3 class="quiz__question">Какую площадь дома рассматриваете?</h3>
+          <div class="quiz__options">
+            <button type="button" class="quiz__option">До 120 м²</button>
+            <button type="button" class="quiz__option">120–180 м²</button>
+            <button type="button" class="quiz__option">180–250 м²</button>
+            <button type="button" class="quiz__option">Более 250 м²</button>
+          </div>
+        </div>
+
+        <div class="quiz__step" data-step="3" data-question="Есть ли у вас участок?">
+          <span class="quiz__step-label">Вопрос 3 из 5</span>
+          <h3 class="quiz__question">Есть ли у вас участок?</h3>
+          <div class="quiz__options">
+            <button type="button" class="quiz__option">Да</button>
+            <button type="button" class="quiz__option">Нет</button>
+          </div>
+        </div>
+
+        <div class="quiz__step" data-step="4" data-question="В каком городе планируете строительство?">
+          <span class="quiz__step-label">Вопрос 4 из 5</span>
+          <h3 class="quiz__question">В каком городе планируете строительство?</h3>
+          <div class="quiz__options">
+            <button type="button" class="quiz__option">Махачкала</button>
+            <button type="button" class="quiz__option">Каспийск</button>
+            <button type="button" class="quiz__option">Дербент</button>
+            <button type="button" class="quiz__option">Хасавюрт</button>
+            <button type="button" class="quiz__option">Другой населённый пункт</button>
+          </div>
+        </div>
+
+        <div class="quiz__step" data-step="5" data-question="Когда планируете начать строительство?">
+          <span class="quiz__step-label">Вопрос 5 из 5</span>
+          <h3 class="quiz__question">Когда планируете начать строительство?</h3>
+          <div class="quiz__options">
+            <button type="button" class="quiz__option">В течение 1 месяца</button>
+            <button type="button" class="quiz__option">В течение 3 месяцев</button>
+            <button type="button" class="quiz__option">В течение 6 месяцев</button>
+            <button type="button" class="quiz__option">Пока изучаю варианты</button>
+          </div>
+        </div>
+
+        <div class="quiz__step" data-step="6">
+          <span class="quiz__step-label">Последний шаг</span>
+          <h3 class="quiz__question">Куда прислать расчёт?</h3>
+          <p class="quiz__lead">Менеджер произведёт расчёт и озвучит его, а пока мы отправим вам готовый каталог типовых проектов с ценами в формате PDF.</p>
+          <form class="quiz__form js-lead-form" id="quizForm">
+            <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+            <div class="form__row">
+              <label>Имя
+                <input type="text" name="name" placeholder="Как к вам обращаться" required>
+              </label>
+            </div>
+            <div class="form__row">
+              <label>Телефон
+                <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+              </label>
+            </div>
+            <button type="submit" class="btn btn--accent btn--lg form__submit">Получить расчёт</button>
+          </form>
+        </div>
+
+        <button type="button" class="quiz__back" id="quizBack" hidden>← Назад</button>
       </div>
     </div>
   </section>
@@ -92,7 +182,7 @@
         <div class="adv__item">
           <div class="adv__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 4h16v4H4zM4 10h16v10H4z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 14h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
           <h3>Проектирование бесплатно</h3>
-          <p>При заключении договора на строительство разработка проекта не оплачивается отдельно.</p>
+          <p>При заключении договора на строительство стоимость разработки проекта вычитается из итоговой стоимости строительства.</p>
         </div>
         <div class="adv__item">
           <div class="adv__icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
@@ -125,13 +215,13 @@
           <span class="kit__step">02</span>
           <h3>Предчистовая</h3>
           <p>Дом полностью готов к чистовой отделке: инженерные сети подведены, поверхности подготовлены.</p>
-          <span class="kit__price">от 30 000 ₽/м²</span>
+          <span class="kit__price">от 45 000 ₽/м²</span>
         </div>
         <div class="kit">
           <span class="kit__step">03</span>
           <h3>Под ключ</h3>
           <p>Готовый дом под заселение, включая внутреннюю отделку. Заезжайте и живите.</p>
-          <span class="kit__price">от 30 000 ₽/м²</span>
+          <span class="kit__price">по договорённости</span>
         </div>
       </div>
       <p class="kits__note">Итоговая стоимость зависит от площади, проекта, комплектации и материалов — рассчитаем на бесплатной консультации.</p>
@@ -145,12 +235,14 @@
       <h2 class="section__title">Полный цикл — от идеи до готового двора</h2>
       <div class="grid services__grid">
         <div class="service">
-          <h3>Проектирование по каталогу</h3>
+          <h3>Подбор проекта</h3>
           <p>Выбор готового проекта дома из каталога компании с учётом ваших пожеланий по планировке.</p>
+          <span class="service__price">бесплатно при заключении договора</span>
         </div>
         <div class="service">
           <h3>Индивидуальное проектирование</h3>
           <p>Разработка проекта с нуля силами штатных архитекторов и конструкторов под ваш участок.</p>
+          <span class="service__price">от 500 ₽/м², бесплатно при заключении договора</span>
         </div>
         <div class="service">
           <h3>Строительство «Каркас»</h3>
@@ -160,12 +252,12 @@
         <div class="service">
           <h3>Строительство «Предчистовая»</h3>
           <p>Дом с разведёнными инженерными сетями, готовый к чистовой отделке.</p>
-          <span class="service__price">от 30 000 ₽/м²</span>
+          <span class="service__price">от 45 000 ₽/м²</span>
         </div>
         <div class="service">
           <h3>Строительство «Под ключ»</h3>
           <p>Полностью готовый к заселению дом, включая внутреннюю отделку.</p>
-          <span class="service__price">от 30 000 ₽/м²</span>
+          <span class="service__price">по договорённости</span>
         </div>
         <div class="service">
           <h3>Наружные работы</h3>
@@ -194,14 +286,13 @@
             <tr><th>Услуга</th><th>Стоимость</th></tr>
           </thead>
           <tbody>
-            <tr><td>Проектирование по каталогу</td><td>бесплатно при заключении договора на строительство</td></tr>
-            <tr><td>Индивидуальное проектирование</td><td>бесплатно при заключении договора на строительство</td></tr>
+            <tr><td>Подбор проекта из каталога</td><td>бесплатно при заключении договора на строительство</td></tr>
+            <tr><td>Индивидуальное проектирование</td><td>от 500 ₽/м², бесплатно при заключении договора на строительство</td></tr>
             <tr><td>Строительство «Каркас»</td><td>от 30 000 ₽/м²</td></tr>
-            <tr><td>Строительство «Предчистовая»</td><td>от 30 000 ₽/м²</td></tr>
-            <tr><td>Строительство «Под ключ»</td><td>от 30 000 ₽/м²</td></tr>
+            <tr><td>Строительство «Предчистовая»</td><td>от 45 000 ₽/м²</td></tr>
+            <tr><td>Строительство «Под ключ»</td><td>по договорённости</td></tr>
             <tr><td>Наружные работы</td><td>по смете, после осмотра участка</td></tr>
             <tr><td>Благоустройство территории</td><td>по смете, после осмотра участка</td></tr>
-            <tr><td>Средний чек проекта «под ключ»</td><td>≈ 7 000 000 ₽</td></tr>
           </tbody>
         </table>
       </div>
@@ -222,13 +313,13 @@
         </div>
         <div class="step">
           <span class="step__num">2</span>
-          <h3>Комплектация и договор</h3>
-          <p>Согласовываем комплектацию — каркас, предчистовая или под ключ, фиксируем стоимость в договоре.</p>
+          <h3>Проектирование</h3>
+          <p>Штатные архитекторы и конструкторы готовят или дорабатывают проект под ваш участок и пожелания.</p>
         </div>
         <div class="step">
           <span class="step__num">3</span>
-          <h3>Проектирование</h3>
-          <p>Штатные архитекторы и конструкторы готовят или дорабатывают проект — бесплатно по договору строительства.</p>
+          <h3>Комплектация и договор</h3>
+          <p>Согласовываем комплектацию — каркас, предчистовая или под ключ, фиксируем стоимость в договоре.</p>
         </div>
         <div class="step">
           <span class="step__num">4</span>
@@ -254,24 +345,109 @@
     <div class="container">
       <p class="section__eyebrow">Построенные объекты</p>
       <h2 class="section__title">Более 100 домов по Дагестану с 2019 года</h2>
-      <div class="grid objects__grid">
+      <div class="grid objects__grid" id="objectsGrid">
         <div class="object">
-          <div class="object__img" style="background:linear-gradient(135deg,#232323,#151515)"></div>
-          <h3>Дом «под ключ», Махачкала</h3>
-          <p>Площадь 220 м², комплектация «под ключ», срок строительства 8 месяцев.</p>
+          <img class="object__img" src="assets/obj01.jpg" alt="Барнхаус «под ключ» 102 м², п. Ленинкент" loading="lazy">
+          <h3>Барнхаус «под ключ»</h3>
+          <p>102 м² · п. Ленинкент</p>
         </div>
         <div class="object">
-          <div class="object__img" style="background:linear-gradient(135deg,#262119,#161310)"></div>
-          <h3>Дом «предчистовая», Каспийск</h3>
-          <p>Площадь 180 м², индивидуальный проект, участок под ключевые коммуникации.</p>
+          <img class="object__img" src="assets/obj02.jpg" alt="Дом «под ключ» 120 м², г. Каспийск" loading="lazy">
+          <h3>Дом «под ключ»</h3>
+          <p>120 м² · г. Каспийск</p>
         </div>
         <div class="object">
-          <div class="object__img" style="background:linear-gradient(135deg,#20201d,#141412)"></div>
-          <h3>Дом «каркас» с благоустройством, Избербаш</h3>
-          <p>Площадь 260 м², каркасная комплектация + отдельно наружные работы и озеленение двора.</p>
+          <img class="object__img" src="assets/obj03.jpg" alt="Дом «Предчистовая» 120 м², п. Агачаул" loading="lazy">
+          <h3>Дом «Предчистовая»</h3>
+          <p>120 м² · п. Агачаул</p>
+        </div>
+        <div class="object">
+          <img class="object__img" src="assets/obj04.jpg" alt="Дом «Предчистовая» 150 м², п. Ленинкент" loading="lazy">
+          <h3>Дом «Предчистовая»</h3>
+          <p>150 м² · п. Ленинкент</p>
+        </div>
+        <div class="object">
+          <img class="object__img" src="assets/obj05.jpg" alt="Дом «Под ключ» 190 м², п. Зеленоморск" loading="lazy">
+          <h3>Дом «Под ключ»</h3>
+          <p>190 м² · п. Зеленоморск</p>
+        </div>
+        <div class="object">
+          <img class="object__img" src="assets/obj06.jpg" alt="Дом «Каркас» 180 м², г. Буйнакск" loading="lazy">
+          <h3>Дом «Каркас»</h3>
+          <p>180 м² · г. Буйнакск</p>
+        </div>
+        <div class="object">
+          <img class="object__img" src="assets/obj07.jpg" alt="Дом «Каркас» 288 м², п. Новый Хушет" loading="lazy">
+          <h3>Дом «Каркас»</h3>
+          <p>288 м² · п. Новый Хушет</p>
+        </div>
+        <div class="object">
+          <img class="object__img" src="assets/obj08.jpg" alt="Барнхаус «под ключ» 190 м², г. Дербент" loading="lazy">
+          <h3>Барнхаус «под ключ»</h3>
+          <p>190 м² · г. Дербент</p>
+        </div>
+        <div class="object object--more">
+          <img class="object__img" src="assets/obj09.jpg" alt="Дом «под ключ» 132 м², п. Ругуджинский" loading="lazy">
+          <h3>Дом «под ключ»</h3>
+          <p>132 м² · п. Ругуджинский</p>
+        </div>
+        <div class="object object--more">
+          <img class="object__img" src="assets/obj10.jpg" alt="Дом «под ключ» 380 м², г. Махачкала" loading="lazy">
+          <h3>Дом «под ключ»</h3>
+          <p>380 м² · г. Махачкала</p>
+        </div>
+        <div class="object object--more">
+          <img class="object__img" src="assets/obj11.jpg" alt="Модульный дом «под ключ» 50 м², г. Махачкала" loading="lazy">
+          <h3>Модульный дом «под ключ»</h3>
+          <p>50 м² · г. Махачкала</p>
+        </div>
+        <div class="object object--more">
+          <img class="object__img" src="assets/obj12.jpg" alt="Дом «под ключ» 150 м², п. Шамхал" loading="lazy">
+          <h3>Дом «под ключ»</h3>
+          <p>150 м² · п. Шамхал</p>
+        </div>
+        <div class="object object--more">
+          <img class="object__img" src="assets/obj13.jpg" alt="Дом «под ключ» 190 м², п. Семендер" loading="lazy">
+          <h3>Дом «под ключ»</h3>
+          <p>190 м² · п. Семендер</p>
+        </div>
+        <div class="object object--more">
+          <img class="object__img" src="assets/obj14.jpg" alt="Дом «предчистовая» 72 м², п. Новый Хушет" loading="lazy">
+          <h3>Дом «предчистовая»</h3>
+          <p>72 м² · п. Новый Хушет</p>
+        </div>
+        <div class="object object--more">
+          <img class="object__img" src="assets/obj15.jpg" alt="Дом «каркас» 240 м², п. Новый Хушет" loading="lazy">
+          <h3>Дом «каркас»</h3>
+          <p>240 м² · п. Новый Хушет</p>
+        </div>
+        <div class="object object--more">
+          <img class="object__img" src="assets/obj16.jpg" alt="Дом «Предчистовая» 240 м², г. Каспийск" loading="lazy">
+          <h3>Дом «Предчистовая»</h3>
+          <p>240 м² · г. Каспийск</p>
+        </div>
+        <div class="object object--more">
+          <img class="object__img" src="assets/obj17.jpg" alt="Дом «каркас» 200 м², п. Красноармейск" loading="lazy">
+          <h3>Дом «каркас»</h3>
+          <p>200 м² · п. Красноармейск</p>
+        </div>
+        <div class="object object--more">
+          <img class="object__img" src="assets/obj18.jpg" alt="Дом «под ключ» 120 м², п. Новые Тарки" loading="lazy">
+          <h3>Дом «под ключ»</h3>
+          <p>120 м² · п. Новые Тарки</p>
+        </div>
+        <div class="object object--more">
+          <img class="object__img" src="assets/obj19.jpg" alt="Двойной барнхаус «под ключ» 107 м², п. Зеленоморск" loading="lazy">
+          <h3>Двойной барнхаус «под ключ»</h3>
+          <p>107 м² · п. Зеленоморск</p>
+        </div>
+        <div class="object object--more">
+          <img class="object__img" src="assets/obj20.jpg" alt="Дом из клееного бруса «под ключ» 110 м², г. Каспийск" loading="lazy">
+          <h3>Дом из клеёного бруса «под ключ»</h3>
+          <p>110 м² · г. Каспийск</p>
         </div>
       </div>
-      <p class="objects__note">Фото объектов — заглушки для демонстрации структуры. Заменим на реальные фотографии построенных домов.</p>
+      <button type="button" class="btn btn--ghost objects__toggle" id="objectsToggle">Показать все 20 объектов</button>
     </div>
   </section>
 
@@ -303,7 +479,7 @@
         </details>
         <details class="faq__item">
           <summary>Почему строительная компания, а не частный бригадир?</summary>
-          <p>У компании есть штатная команда, гарантия 15 лет по договору, фиксированная стоимость и 3 офиса для очного взаимодействия — в отличие от частных исполнителей, где сложно проверить квалификацию и получить гарантии.</p>
+          <p>У компании есть штатная команда, гарантия 15 лет по договору, фиксированная стоимость и 2 офиса для очного взаимодействия — в отличие от частных исполнителей, где сложно проверить квалификацию и получить гарантии.</p>
         </details>
       </div>
     </div>
@@ -338,7 +514,7 @@
         </form>
       </div>
       <div class="map-col">
-        <iframe class="map" src="https://yandex.ru/map-widget/v1/?ll=47.504700%2C42.984900&z=13&pt=47.504700,42.984900,pm2rdm" width="100%" height="100%" frameborder="0" loading="lazy" title="Офисы СтройТайм на карте"></iframe>
+        <iframe class="map" src="https://yandex.ru/map-widget/v1/?ll=47.503000%2C42.966200&z=15&pt=47.505742,42.964993,pm2rdm~47.500298,42.967453,pm2bdm" width="100%" height="100%" frameborder="0" loading="lazy" title="Офисы СтройТайм на карте"></iframe>
       </div>
     </div>
   </section>
@@ -347,25 +523,29 @@
   <section class="section contacts" id="contacts">
     <div class="container">
       <p class="section__eyebrow">Контакты</p>
-      <h2 class="section__title">3 офиса — приезжайте на консультацию</h2>
+      <h2 class="section__title">2 офиса в Махачкале — приезжайте на консультацию</h2>
       <div class="grid contacts__grid">
         <div class="contact-card">
-          <h3>Махачкала</h3>
-          <p>ул. Ирчи Казака, 21</p>
-        </div>
-        <div class="contact-card">
-          <h3>Махачкала</h3>
+          <h3>Офис 1 — Махачкала</h3>
           <p>ул. Ирчи Казака, 53А</p>
+          <a class="contact-card__map" href="https://yandex.ru/maps/-/CTXR7AK3" target="_blank" rel="noopener">Открыть на карте →</a>
         </div>
         <div class="contact-card">
-          <h3>Избербаш</h3>
-          <p>ул. Гусейханова, 7</p>
+          <h3>Офис 2 — Махачкала</h3>
+          <p>ул. Ирчи Казака, 21</p>
+          <a class="contact-card__map" href="https://yandex.ru/maps/-/CTXRz86z" target="_blank" rel="noopener">Открыть на карте →</a>
         </div>
         <div class="contact-card contact-card--phone">
           <h3>Связаться</h3>
-          <p><a href="tel:+79280000000">+7 (928) 000-00-00</a></p>
+          <p><a href="tel:+79282388856">+7 (928) 238-88-56</a></p>
           <p><a href="https://t.me/Stroytime05" target="_blank" rel="noopener">Telegram: @Stroytime05</a></p>
         </div>
+      </div>
+      <div class="contacts__social">
+        <a href="https://t.me/stroytime_05" target="_blank" rel="noopener">Telegram-канал</a>
+        <a href="https://youtube.com/@stroytime05" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://wa.me/79282388856" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://instagram.com/stroytime05" target="_blank" rel="noopener">Instagram</a>
       </div>
     </div>
   </section>
@@ -375,7 +555,7 @@
 <footer class="footer">
   <div class="container footer__inner">
     <div class="footer__brand">
-      <a href="#" class="logo"><span class="logo__main">Строй</span><span class="logo__suffix">Тайм</span></a>
+      <a href="#" class="logo"><img src="assets/logo.png" alt="СтройТайм" class="logo__img"></a>
       <p>Проектирование и строительство частных домов в Дагестане с 2019 года.</p>
     </div>
     <div class="footer__col">
@@ -387,9 +567,16 @@
     </div>
     <div class="footer__col">
       <h4>Контакты</h4>
-      <a href="tel:+79280000000">+7 (928) 000-00-00</a>
+      <a href="tel:+79282388856">+7 (928) 238-88-56</a>
       <a href="https://t.me/Stroytime05" target="_blank" rel="noopener">Telegram @Stroytime05</a>
       <a href="privacy.html">Политика конфиденциальности</a>
+    </div>
+    <div class="footer__col">
+      <h4>Мы в сети</h4>
+      <a href="https://t.me/stroytime_05" target="_blank" rel="noopener">Telegram-канал</a>
+      <a href="https://youtube.com/@stroytime05" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://wa.me/79282388856" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://instagram.com/stroytime05" target="_blank" rel="noopener">Instagram</a>
     </div>
   </div>
   <div class="container footer__bottom">
@@ -400,6 +587,19 @@
 <a href="https://t.me/Stroytime05" target="_blank" rel="noopener" class="fab" aria-label="Написать в Telegram">
   <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M21 3L2 10.5l6 2.5m13-10l-3 16.5-7-5m10-11.5l-10 11.5m0 0l-1 5.5 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </a>
+
+<button type="button" class="video-card" id="videoCardOpen" aria-label="Смотреть видео-визитку">
+  <img src="assets/video-card-poster.jpg" alt="Видео-визитка СтройТайм">
+  <span class="video-card__play"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+</button>
+
+<div class="video-modal" id="videoModal" hidden>
+  <div class="video-modal__backdrop" id="videoModalClose"></div>
+  <div class="video-modal__box">
+    <button type="button" class="video-modal__close" id="videoModalCloseBtn" aria-label="Закрыть">✕</button>
+    <video id="videoModalPlayer" src="assets/video-card.mp4" poster="assets/video-card-poster.jpg" controls playsinline></video>
+  </div>
+</div>
 
 <script src="script.js"></script>
 </body>
