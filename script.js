@@ -52,14 +52,18 @@
     fd.forEach((v, k) => { payload[k] = v; });
 
     if (payload._gotcha) return;
+    if (!form.elements.consent?.checked) {
+      form.elements.consent?.focus();
+      return;
+    }
 
     if (form.dataset.quizAnswers) {
       const extra = payload.comment ? payload.comment + '\n\n' : '';
       payload.comment = extra + form.dataset.quizAnswers;
     }
 
-    if (!payload.name || (!payload.phone && !payload.contact)) {
-      alert('Заполните имя и контактные данные');
+    if (!String(payload.name || '').trim() || String(payload.phone || '').replace(/\D/g, '').length !== 11) {
+      alert('Укажите имя и телефон из 11 цифр');
       return;
     }
 

@@ -9,6 +9,20 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="canonical" href="https://murzzsite.github.io/stroytime-dagestan/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0d0d10">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="СтройТайм: проектирование и строительство домов в Дагестане">
+<meta property="og:description" content="Проектирование домов, каркас, предчистовая и под ключ в Дагестане. Построенные объекты, цены и консультация.">
+<meta property="og:url" content="https://murzzsite.github.io/stroytime-dagestan/">
+<meta property="og:image" content="https://murzzsite.github.io/stroytime-dagestan/assets/obj01.jpg">
+<meta property="og:image:alt" content="Построенный барнхаус 102 м² в Ленинкенте">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="stylesheet" href="content.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","@id":"https://murzzsite.github.io/stroytime-dagestan/#company","name":"СтройТайм","url":"https://murzzsite.github.io/stroytime-dagestan/","logo":"https://murzzsite.github.io/stroytime-dagestan/assets/logo.png","image":"https://murzzsite.github.io/stroytime-dagestan/assets/obj01.jpg","telephone":"+79282388856","description":"Проектирование и строительство частных домов в Дагестане. Каркас, предчистовая и под ключ.","areaServed":{"@type":"AdministrativeArea","name":"Республика Дагестан"},"sameAs":["https://t.me/stroytime_05","https://youtube.com/@stroytime05"],"location":[{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Махачкала","addressRegion":"Республика Дагестан","streetAddress":"ул. Ирчи Казака, 53А","addressCountry":"RU"}},{"@type":"Place","address":{"@type":"PostalAddress","addressLocality":"Махачкала","addressRegion":"Республика Дагестан","streetAddress":"ул. Ирчи Казака, 21","addressCountry":"RU"}}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Проектирование и комплектации строительства","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Индивидуальное проектирование","url":"https://murzzsite.github.io/stroytime-dagestan/proektirovanie.html"},"priceSpecification":{"@type":"UnitPriceSpecification","minPrice":500,"priceCurrency":"RUB","unitText":"м²"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Каркас","url":"https://murzzsite.github.io/stroytime-dagestan/stroitelstvo.html"},"priceSpecification":{"@type":"UnitPriceSpecification","minPrice":30000,"priceCurrency":"RUB","unitText":"м²"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Предчистовая","url":"https://murzzsite.github.io/stroytime-dagestan/stroitelstvo.html"},"priceSpecification":{"@type":"UnitPriceSpecification","minPrice":45000,"priceCurrency":"RUB","unitText":"м²"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Строительство под ключ","url":"https://murzzsite.github.io/stroytime-dagestan/stroitelstvo.html"}}]}}</script>
 </head>
 <body>
 
@@ -148,7 +162,8 @@
                 <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
               </label>
             </div>
-            <button type="submit" class="btn btn--accent btn--lg form__submit">Получить расчёт</button>
+            <label class="form__consent"><input type="checkbox" name="consent" value="yes" required><span>Даю <a href="consent.html" target="_blank" rel="noopener">согласие на обработку персональных данных</a>. <a href="privacy.html" target="_blank" rel="noopener">Политика обработки данных</a>.</span></label>
+          <button type="submit" class="btn btn--accent btn--lg form__submit">Получить расчёт</button>
           </form>
         </div>
 
@@ -222,6 +237,7 @@
           <h3>Под ключ</h3>
           <p>Готовый дом под заселение, включая внутреннюю отделку. Заезжайте и живите.</p>
           <span class="kit__price">по договорённости</span>
+          <a class="detail-link" href="stroitelstvo.html">Подробнее о строительстве</a>
         </div>
       </div>
       <p class="kits__note">Итоговая стоимость зависит от площади, проекта, комплектации и материалов — рассчитаем на бесплатной консультации.</p>
@@ -243,6 +259,7 @@
           <h3>Индивидуальное проектирование</h3>
           <p>Разработка проекта с нуля силами штатных архитекторов и конструкторов под ваш участок.</p>
           <span class="service__price">от 500 ₽/м², бесплатно при заключении договора</span>
+          <a class="detail-link" href="proektirovanie.html">Подробнее о проектировании</a>
         </div>
         <div class="service">
           <h3>Строительство «Каркас»</h3>
@@ -509,8 +526,9 @@
               <textarea name="comment" rows="3" placeholder="Площадь, район, комплектация — если уже известно"></textarea>
             </label>
           </div>
+          <label class="form__consent"><input type="checkbox" name="consent" value="yes" required><span>Даю <a href="consent.html" target="_blank" rel="noopener">согласие на обработку персональных данных</a>. <a href="privacy.html" target="_blank" rel="noopener">Политика обработки данных</a>.</span></label>
           <button type="submit" class="btn btn--accent btn--lg form__submit">Отправить заявку</button>
-          <p class="form__legal">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">политикой обработки персональных данных</a>.</p>
+
         </form>
       </div>
       <div class="map-col">
@@ -529,11 +547,13 @@
           <h3>Офис 1 — Махачкала</h3>
           <p>ул. Ирчи Казака, 53А</p>
           <a class="contact-card__map" href="https://yandex.ru/maps/-/CTXR7AK3" target="_blank" rel="noopener">Открыть на карте →</a>
+          <a class="contact-card__map" href="https://yandex.ru/maps/org/stroytaym/69566126842/reviews/" target="_blank" rel="noopener">Отзывы на Яндексе →</a>
         </div>
         <div class="contact-card">
           <h3>Офис 2 — Махачкала</h3>
           <p>ул. Ирчи Казака, 21</p>
           <a class="contact-card__map" href="https://yandex.ru/maps/-/CTXRz86z" target="_blank" rel="noopener">Открыть на карте →</a>
+          <a class="contact-card__map" href="https://yandex.ru/maps/org/stroytaym/230769085510/reviews/" target="_blank" rel="noopener">Отзывы на Яндексе →</a>
         </div>
         <div class="contact-card contact-card--phone">
           <h3>Связаться</h3>
@@ -570,6 +590,7 @@
       <a href="tel:+79282388856">+7 (928) 238-88-56</a>
       <a href="https://t.me/Stroytime05" target="_blank" rel="noopener">Telegram @Stroytime05</a>
       <a href="privacy.html">Политика конфиденциальности</a>
+      <a href="consent.html">Согласие на обработку данных</a>
     </div>
     <div class="footer__col">
       <h4>Мы в сети</h4>
